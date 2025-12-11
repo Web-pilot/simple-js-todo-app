@@ -1,0 +1,114 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #f4f4f9;           
+  --container-bg: #ffffff;      
+  --header-color: #333333;      
+  --input-bg: #f0f0f5;         
+  --input-text: #333333;        
+  --button-bg: #4CAF50;        
+  --button-text: #ffffff;       
+  --task-bg: #ffffff;             
+  --task-hover: #f1f5f9;      
+  --task-completed: #b0b0b0;    
+  --delete-bg: #e74c3c;         
+  --delete-text: #ffffff;        
+  --border-color: #dcdcdc;      
+  --accent-color: #8e44ad;       
+}
+body {
+    font-family: "Poppins", sans-serif;
+}
+.container {
+    background: var(--bg-color);
+    padding: 20px;
+}
+.todo__container {
+    background: var(--container-bg);
+    padding: 10px;
+}
+
+.input__container {
+    /* padding: 5px; */
+    margin: 5px 0;
+}
+input[type="text"] {
+    padding:5px;
+    border: 2px solid var(--border-color);
+    outline: none;
+    border-radius: 5px;
+    width: 70%;
+}
+button {
+    display: inline-block;
+    padding: 7px 15px;
+    margin: 0 5px;
+    cursor: pointer;
+    border:none;
+    border-radius: 5px;
+    width: 25%;
+}
+
+.todos {
+    list-style-type: circle;
+    list-style-position: inside;
+}
+
+.todo {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type="checkbox"] {
+    cursor: pointer;
+}
+#delete {
+    font-size: 15px;
+    cursor: pointer;
+    color: var(--delete-bg);
+    width: 15px;
+    height: 15px;
+    background: var(--bg-color);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   /* text-decoration: l; */
+}
+
+.task {
+    position: relative;
+    padding-left: 20px;
+}
+
+.completed {
+    text-decoration: line-through;
+    text-decoration-thickness: 3px;
+     color: #888
+}
+
+.text::before {
+   content: "";
+  width: 12px;
+  height: 12px;
+  border: 1px solid black;
+  border-radius: 50%;        /* makes it a circle */
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%); 
+}
+
+.completed.text::before {
+   background: black;
+}
