@@ -1,28 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-     <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
     <title>Todo List</title>
-</head>
-<body>
-    <div class="container">
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">JS Projects</div>
+        <ul class="nav-links">
+          <li><a href="https://timepanel.netlify.app/">Digital clock</a></li>
+          <li>
+            <a href="https://quickcalculatoronline.netlify.app/">Calculator</a>
+          </li>
+          <li><a href="https://todoni.netlify.app/">Todo App</a></li>
+          <li><a href="https://voicefromtext.netlify.app/">TTSpeech</a></li>
+        </ul>
+        <div class="hamburger">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="container">
         <h3>Task ToDo</h3>
         <div class="todo__container">
-            <div class="input__container">
-                <input type="text" placeholder="Add a new task" id="task"><button id="add-btn">Add</button>
-            </div>
+          <div class="input__container">
+            <input type="text" placeholder="Add a new task" id="task" /><button
+              id="add-btn"
+            >
+              Add
+            </button>
+          </div>
 
-            <h3>Task list:</h3>
-            <ul class="todos">
-                <!-- TASK WILL BE ADDED HERE -->
-            </ul>
-
+          <h4>Task list:</h4>
+          <ul class="todos">
+            <!-- TASK WILL BE ADDED HERE -->
+          </ul>
         </div>
-    </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Contact us on WhatsApp:</p>
+      <a
+        href="https://wa.me/2349068155992"
+        target="_blank"
+        class="whatsapp-link"
+      >
+        Chat with us
+      </a>
+    </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

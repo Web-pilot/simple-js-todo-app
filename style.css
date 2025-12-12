@@ -23,20 +23,98 @@
   --border-color: #dcdcdc;      
   --accent-color: #8e44ad;       
 }
+
+html,
 body {
-    font-family: "Poppins", sans-serif;
+  height: 100%;
+  font-family: "Poppins", sans-serif;
 }
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+/* Navbar styles */
+header {
+  position: fixed;
+  top: 0;
+  background-color: #1e1e1e;
+  color: white;
+  height: 50px;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff6347;
+}
+
+/* Hamburger menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  margin: 4px 0;
+  transition: all 0.3s;
+}
+
+main {
+  flex: 1;
+  margin: 0 auto;
+  width: 80%;
+}
+
 .container {
     background: var(--bg-color);
-    padding: 20px;
+    padding: 10px;
+    margin: 5rem auto;
+    width: 60%;
 }
 .todo__container {
     background: var(--container-bg);
     padding: 10px;
+    width: 100%;
 }
 
 .input__container {
-    /* padding: 5px; */
     margin: 5px 0;
 }
 input[type="text"] {
@@ -56,6 +134,9 @@ button {
     width: 25%;
 }
 
+.container h4 {
+    margin-top: 15px;
+}
 .todos {
     list-style-type: circle;
     list-style-position: inside;
@@ -69,6 +150,7 @@ button {
     margin: 5px;
     border-radius: 5px;
     cursor: pointer;
+    font-size: 13px;
 }
 input[type="checkbox"] {
     cursor: pointer;
@@ -86,7 +168,7 @@ input[type="checkbox"] {
    /* text-decoration: l; */
 }
 
-.task {
+.text {
     position: relative;
     padding-left: 20px;
 }
@@ -109,6 +191,61 @@ input[type="checkbox"] {
   transform: translateY(-50%); 
 }
 
-.completed.text::before {
-   background: black;
+.text.completed::before {
+    background: black;
+}
+
+/* Responsive styles */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    height: calc(100vh - 60px);
+    background-color: #1e1e1e;
+    flex-direction: column;
+    width: 200px;
+    align-items: center;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .nav-links li {
+    margin: 20px 0;
+  }
+
+  .nav-links.active {
+    transform: translateX(0);
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .container {
+    width: 80%;
+  }
+}
+
+/* Footer styles */
+.footer {
+  background-color: #1e1e1e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.whatsapp-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 20px;
+  background-color: #25d366; /* WhatsApp green */
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.whatsapp-link:hover {
+  background-color: #1ebe5d;
 }

@@ -10,7 +10,7 @@ function addTask() {
   } else {
     const li = document.createElement("li");
     li.classList.add("todo");
-    li.innerHTML = ` <p class="">
+    li.innerHTML = ` <p class="text">
                          <span class="task">${task.value}</span>
                    </p>
                     <span id="delete"><i class="fas fa-trash"></i></span>`;
@@ -24,7 +24,7 @@ function addTask() {
     });
 
     document.querySelectorAll(".todo").forEach((btn) => {
-        btn.addEventListener("dblclick", markTaskCompleted)
+        btn.addEventListener("click", markTaskCompleted)
     });
   }
 }
